@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:opsz,wght@18..144,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --color-chrysler-blue: #5722cd;
+    --color-majorelle-blue: #4b49e8;
+    --color-magnolia: #f2f0ff;
+    --color-french-rose: #ed4385;
+    --color-night: #0c0c0c;
+}
+
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body{
+    font-family: "Roboto", sans-serif;
+}
+
+h1, h2{
+    font-family: "Merriweather", serif;
+}
